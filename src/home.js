@@ -1,5 +1,5 @@
 import './home.css';
-import printSamples from './print-samples.png' with { type: 'file' };
+import printSamples from './print-samples.webp' with { type: 'file' };
 
 const services = [
   ['个性化标识', '桌牌、编号牌和文字浮雕，可按你的文字、尺寸和使用场景定制。'],
